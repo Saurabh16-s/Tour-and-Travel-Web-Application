@@ -30,12 +30,12 @@ The project is built with a microservices-inspired approach — the core backend
 
 ## Features
 
-- 🔐 **User Authentication** — Secure registration and login with JWT (JSON Web Tokens), stateless session management
-- 🤖 **Agentic AI Trip Planner** — Conversational AI assistant powered by LangGraph + LLaMA 3.3 70B via Groq for intelligent, multi-step travel planning
-- 📧 **Email Notifications** — Transactional emails via AWS SES (booking confirmations, welcome emails)
-- 🐳 **Dockerized Deployment** — Multi-container setup orchestrated with Docker Compose
-- 🌐 **Nginx Reverse Proxy** — Single entry point routing traffic to frontend, backend, and AI service
-- ☁️ **AWS Infrastructure** — Hosted on EC2 with S3 and SES integrations
+-  **User Authentication** — Secure registration and login with JWT (JSON Web Tokens), stateless session management
+-  **Agentic AI Trip Planner** — Conversational AI assistant powered by LangGraph + LLaMA 3.3 70B via Groq for intelligent, multi-step travel planning
+-  **Email Notifications** — Transactional emails via AWS SES (booking confirmations, welcome emails)
+-  **Dockerized Deployment** — Multi-container setup orchestrated with Docker Compose
+-  **Nginx Reverse Proxy** — Single entry point routing traffic to frontend, backend, and AI service
+-  **AWS Infrastructure** — Hosted on EC2 with S3 and SES integrations
 
 ---
 
